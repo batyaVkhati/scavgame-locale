@@ -4205,92 +4205,92 @@
                 "...А-а... Добра... Н-Ну... Т-тады, б-бывай..."
             ],
             "wwmr": [
-                "Okay... I'm here... I'm finally down here. Let's do this. The objective should be somewhere around here.",
-                "The... Objective... Should be somewhere in here... No more messing around. Let's go.",
-                "I made it... I made it..? Hmmh... It should be somewhere around here... Let's get this over with."
+                "Ну вось... Я дабраўся... Я нарэшце ў самым нізе. Пачнём жа. Мэта мае быць недзе тут.",
+                "Мэта... Мае быць недзе тут... Годзе марудзіць. Наперад.",
+                "Я здолеў... Здолеў жа..? Хммг... Яна, відаць, недзе побач... Пакончым з гэтым."
             ],
             "cargo1": [
-                "I... I think this... Is... it..?"
+                "Мне... мне здаецца, гэта... Гэта... яно..?"
             ],
             "cargo2": [
-                "That... Is not a batt....wh... W-what's it... Doing..?"
+                "Гэта... Не бат....ш... Ш-што яна... Робіць..?"
             ],
             "cargoimpale": [
-                "AAAGHH! WHAT THE HELL!? WHY?"
+                "АААА! ЯКОЙ ХАЛЕРЫ!? ЗА ШТО?"
             ],
             "cargoimpale2": [
-                "H-hmm... Well... I... I do feel... Empowered by this..? I feel... L-lighter."
+                "Х-хмм... Ну... Я... я быццам адчуваю... Наплыў сіл ад гэтага..? Мне нібы стала... Л-лягчэй."
             ],
             "cargoimpale3": [
-                "I... I r-really did it... Well... I'll... Let's not get too confident... I think I can use that pod to return. Let's get to the surface."
+                "Я... Я с-сапраўды здолеў... Што ж... Я... Давай не будзем надта самаўпэўненымі... Думаю, можна скарыстацца гэтай капсулай, каб вярнуцца. Час вярнацца на паверхню."
             ],
             "wwmrwrongway": [
-                "I don't think this is the right way... I should go towards the source of those weird pulses..."
+                "Не думаю, што мне сюды... Мне варта накіроўвацца да крыніцы гэтых дзіўных пульсацыяў..."
             ],
             "endlessloop0": [
-                "...Www-wh...what..? What? Why? What just... Why am I back here..? Hnn... What just happened..."
+                "...Шшш-ш... што..? Што? Чаму? Што зараз... Чаму я зноў тут..? Хнн... Што толькі што адбылося..."
             ], 
             "endlessloop1": [
-                "...This is not going like I hoped it would...I don't know what else I could do... Well. Ugh. Third time's the charm, I guess..?"
+                "...Усё ідзе не так, як я спадзяваўся... Не ведаю, што яшчэ можна зрабіць... Што ж. Э-э. Мяркую, Бог любіць тройцу..?"
             ],
             "endlessloop2": [
-                "UUUGGGHHHHH!! WHAT AM I SUPPOSED TO BE DOING!? Damn this... To hell with that heart... Grrrhh...I need to go down to survive anyway. What a shitshow."
+                "УУУГГГХХХХХ!! А ШТО МНЕ ЦЯПЕР РАБІЦЬ!? Ліха на яго... Таксама як і тое сэрца... Грррхх... Усё адно мне трэба спускацца, каб выжыць. Якое глупства."
             ], 
             "endlessloop3": [
-                "Well! I'm not getting out of here, am I... I think I'm getting used to this."
+                "Ну што ж! Я ж адсюль не выберуся, ці не?.. Здаецца, пачынаю звыкаць да гэтага."
             ],
             "endlessloopdefault": [
-                "Oh, round and round we go..."
+                "О, зноў усё нанова..."
             ],  
             "endpodexamine": [
-                "C-cargo... First..."
+                "С-спачатку... Груз..."
             ],
             "ascententer": [
-                "Looks like thats as far as it'll go... The only way's up. Let's go."
+                "Відаць, далей праехаць ужо не атрымаецца... Застаецца толькі паднімацца. Наперад."
             ],
             "labenter": [
-                "(I'll comply for now... Trying to go against them would get me killed. Maybe I'll find an opportunity...)"
+                "(Пакуль што я падпарадкуюся... Калі пайду супраць іх, мяне заб'юць. Можа, у мяне з'явіцца шанец...)"
             ],
             "labresponse": [
-                "(...Like hell I'm talking to them. Not after...that.)"
+                "(...Ні за што з ім не загавару. Не пасля... гэтага.)"
             ],
             "labthink1": [
-                "(This is the moment... If... If I had a gun, or something...)"
+                "(Вось ён, момант... Калі б... Калі б у мяне была стрэльба ці яшчэ нешта...)"
             ],
             "labthink2": [
-                "(I could... Kill him. Shoot that thing on the ceiling... Go through that grate. Escape..?)"
+                "(Я мог бы... Забіць яго. Састрэліць тую штуку на столі... Прайсці праз тую рашотку. Уцячы..?)"
             ],
             "labthink2chip": [
-                "(I could... No. I can't. They'd kill me with the chip. Damn it.)"
+                "(Я мог бы... Не. Не магу. Мяне б забілі з дапамогай чыпа. Чорт.)"
             ],
             "labshoot": [
-                "NNGGRRAAAAHHHH!! FUCK YOU!!! I'M NOT TAKING ANY MORE OF YOUR SHIT!!!"
+                "ННГГРРА-А-А-А-А!! ПАЙШОЎ НАХУЙ!!! Я НЕ БУДУ БОЛЬШ ЦЯРПЕЦЬ ВАШУЮ ХУЙНЮ!!!"
             ],
             "labcommentcalm": [
-                "Nghh... Grrh... They'll pay...",
-                "They'll pay for this...",
-                "Sufffer...the consequences...",
-                "So done. With. This. SHIT!",
-                "Go to hell. Go to hell. All of you...",
-                "It's the end.",
-                "Fuckers. Fuckers. Fuckers. Dipshits.",
-                "No one will care when they go missing.",
-                "(Nothing can stop me.)",
-                "Win stupid fucking prizes..."
+                "Нгхх... Гррх... Яны заплацяць...",
+                "Яны за гэта заплацяць...",
+                "Атрымайце...па заслугах...",
+                "Так задзяўбаўся. Праз. Усё. Гэтае. ДЗЯРМО!",
+                "Да д'ябла. Да д'ябла. Усіх вас...",
+                "Вось і канец.",
+                "Свалата. Ланцакі. Вырадкі. Гаўнякі.",
+                "Ніхто і не заўважыць, калі гэтых недалічацца.",
+                "(Нішто мяне не спыніць.)",
+                "Пажынайце тое, што, блядзь, пасеялі..."
             ],
             "labcommentcombat": [
-                "FUCK YOU!! FUCK YOU!!!! FUCK ALL OF YOU!!!!",
-                "I'LL WATCH THE LIFE DRAIN OUT OF YOUR EYES!!!",
-                "TO HELL WITH YOU!!!",
-                "NO MORE OF THIS SHIT!!",
-                "I'M DONE WITH THESE GAMES!!",
-                "GRRRAAHHHHH!!",
-                "WHO DO YOU THINK YOU FUCKING ARE!?",
-                "NO ONE WILL REMEMBER YOU!!",
-                "YOU'LL ALL PAY FOR WHAT YOU'VE DONE!!",
-                "I'M NOT GOING DOWN!!",
-                "YOU COATED FUCKS!!",
-                "GO TO HELL!!!!"
+                "ІДЗІ НАХУЙ!! НАХУЙ!!!! НААХУЙ УСІХ ВАС!!!!",
+                "Я БУДУ ГЛЕДЗЕЦЬ, ЯК ЗНІКАЕ ЖЫЦЦЁ З ВАШЫХ ВАЧЭЙ!!!",
+                "ІДЗІ К ЧОРТУ!!!",
+                "ГОДЗЕ ГЭТАГА ДЗЯРМА!!",
+                "З МЯНЕ ХОПІЦЬ ГЭТЫХ ГУЛЬНЯЎ!!",
+                "ГРРРАА-А-А-А-А-А!!",
+                "ЗА КАГО ВЫ НАХУЙ СЯБЕ МАЕЦЕ!?",
+                "НІХТО ВАС НЕ ЎСПОМНІЦЬ!!",
+                "ВЫ ЎСЕ ПАПЛАЦІЦЕСЯ ЗА ТОЕ, ШТО ЗРАБІЛІ!!",
+                "Я ТАК ПРОСТА НЕ ЗДОХНУ!!",
+                "ХАЛАТНЫЯ ПОСКУДЗІ!!",
+                "Ў ПЕКЛА ВАС!!!!"
             ],
             "vomitresponse": [
                 "Uuuhmm... You good..?"
